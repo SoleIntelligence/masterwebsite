@@ -3,439 +3,424 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sole Intelligence — Peter Sorensen, DPM, MHA</title>
-  <meta name="description" content="Practical perspectives on AI in clinical medicine and podiatric surgery. Sole Intelligence is the platform of Peter Sorensen, DPM, MHA — physician, policy advocate, and AI educator." />
-  <meta name="keywords" content="podiatry, AI in medicine, healthcare AI, Peter Sorensen DPM, podiatric surgery, clinical AI tools" />
-  <meta property="og:title" content="Sole Intelligence — Peter Sorensen, DPM, MHA" />
-  <meta property="og:description" content="Practical perspectives on AI in clinical medicine. Subscribe on Substack." />
-  <meta property="og:url" content="https://soleintell.com" />
-  <meta property="og:type" content="website" />
-  <link rel="canonical" href="https://soleintell.com" />
-  <link rel="stylesheet" href="styles/globals.css" />
-  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <meta name="description" content="Sole Intelligence helps podiatry students and residents use AI with clarity, practicality, and clinical credibility." />
+  <title>Sole Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
-  <!-- ============================================================
-       NAVIGATION
-  ============================================================ -->
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="index.html" class="nav-logo">
-        <div class="nav-logo-mark">
-          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M7 1L13 7L7 13L1 7L7 1Z" stroke="#3A9EA5" stroke-width="1.2" fill="none"/>
-          </svg>
-        </div>
-        Sole<span>Intelligence</span>
-      </a>
-
-      <ul class="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="pages/about.html">About</a></li>
-        <li><a href="pages/research.html">Research</a></li>
-        <li><a href="pages/advocacy.html">Advocacy</a></li>
-        <li><a href="https://substack.com/@soleintell" target="_blank" rel="noopener" class="nav-cta">Substack ↗</a></li>
-      </ul>
-
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-
-    <div class="nav-mobile" id="mobileNav">
-      <a href="index.html">Home</a>
-      <a href="pages/about.html">About</a>
-      <a href="pages/research.html">Research</a>
-      <a href="pages/advocacy.html">Advocacy</a>
-      <a href="https://substack.com/@soleintell" target="_blank" rel="noopener">Substack ↗</a>
-    </div>
-  </nav>
-
-  <!-- ============================================================
-       HERO SECTION
-  ============================================================ -->
-  <section class="hero">
-    <div class="hero-bg-accent"></div>
-    <div class="container">
-      <div class="hero-grid">
-
-        <!-- Left: Text -->
-        <div class="hero-content">
-          <div class="hero-eyebrow fade-up fade-up-1">Podiatric Surgery · Policy · Practical AI</div>
-
-          <h1 class="fade-up fade-up-2">
-            Peter Sorensen<br>
-            <em>DPM, MHA</em>
-          </h1>
-
-          <p class="hero-sub fade-up fade-up-3">
-            Podiatric physician and surgeon writing about what actually works —
-            in the OR, in clinic, and at the intersection of medicine and technology.
-            Practical tools. Less noise. More time for what matters.
-          </p>
-
-          <div class="hero-creds fade-up fade-up-3">
-            <span class="tag tag-accent">Des Moines University</span>
-            <span class="tag">APMA ELP 2025–26</span>
-            <span class="tag">ASVI Research Chief</span>
-            <span class="tag">Capitol Hill Advocate</span>
-          </div>
-
-          <div class="hero-actions fade-up fade-up-4">
-            <a href="https://substack.com/@soleintell" target="_blank" rel="noopener" class="btn btn-primary">
-              Subscribe on Substack
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <a href="pages/about.html" class="btn btn-outline">About Dr. Sorensen</a>
-          </div>
-        </div>
-
-        <!-- Right: Headshot -->
-        <div class="hero-img-wrap fade-up fade-up-5">
-          <div class="hero-img-inner">
-            <img src="assets/headshot.jpg" alt="Peter Sorensen, DPM, MHA" loading="eager" />
-            <div class="hero-img-caption">
-              <span class="hero-img-label">Peter Sorensen, DPM, MHA</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       INTRO / ABOUT STRIP
-  ============================================================ -->
-  <section class="section section-alt">
-    <div class="container">
-      <div class="split-2">
-
-        <div>
-          <span class="section-tag">What This Is</span>
-          <h2>Medicine, policy, and the tools that actually move the needle</h2>
-        </div>
-
-        <div>
-          <p>
-            Sole Intelligence is the platform of Peter Sorensen, DPM, MHA — a podiatric physician
-            and surgeon with interests in reconstructive surgery, healthcare legislation, and practical
-            AI integration in clinical practice.
-          </p>
-          <p style="margin-top: 1rem;">
-            The Substack is where those threads come together: concise, field-tested perspectives on
-            which AI tools are worth your time, how to use them in clinic and research, and why the
-            right technology can reduce burnout without sacrificing income or outcomes.
-          </p>
-          <a href="pages/about.html" class="btn btn-ghost" style="margin-top: 1.2rem; padding-left: 0;">
-            Full bio →
-          </a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       FEATURED WORK PREVIEW
-  ============================================================ -->
-  <section class="section section-alt">
-    <div class="container">
-      <span class="section-tag">Recent Work</span>
-      <h2 style="margin-bottom: 2rem;">Publications &amp; Presentations</h2>
-
-      <div class="grid-3">
-
-        <!-- Peer-reviewed publication -->
-        <div class="pub-card">
-          <img class="pub-img" src="Martorell.jpg" alt="Martorell Ulcer case report published in Wounds journal" loading="lazy" />
-          <div class="pub-body">
-            <span class="tag tag-accent" style="margin-bottom: 0.7rem;">Peer-Reviewed</span>
-            <h3>Recurrent Martorell Ulcer in a Patient with Hypertension</h3>
-            <p>Case report documenting successful management, published in <em>Wounds</em> journal.</p>
-            <div class="pub-footer">
-              <span class="tag">Wounds Journal</span>
-              <a href="https://www.hmpgloballearningnetwork.com/site/wounds/case-report/recurrent-martorell-ulcer-patient-hypertension-therapeutic-success" target="_blank" rel="noopener" class="btn btn-ghost" style="padding: 0.3rem 0;">Read →</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Podiatry Today cover -->
-        <div class="pub-card">
-          <img class="pub-img" src="PCFD.jpg" alt="Podiatry Today January 2025 cover — Advances in Progressive Collapsing Flatfoot Deformity Surgery" loading="lazy" />
-          <div class="pub-body">
-            <span class="tag tag-accent" style="margin-bottom: 0.7rem;">Cover Feature</span>
-            <h3>Advances in Progressive Collapsing Flatfoot Deformity Surgery</h3>
-            <p>Primary author, January 2025 cover feature in <em>Podiatry Today</em>.</p>
-            <div class="pub-footer">
-              <span class="tag">Podiatry Today · Jan. 2025</span>
-              <a href="https://www.hmpgloballearningnetwork.com/site/podiatry/advances-progressive-collapsing-flatfoot-deformity-surgery" target="_blank" rel="noopener" class="btn btn-ghost" style="padding: 0.3rem 0;">Read →</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Poster -->
-        <div class="pub-card">
-          <img class="pub-img" src="Staged Dynamization.jpg" alt="Research poster: Staged Dynamization for Salvage of Recurrent 1st MTPJ Joint Nonunion — APMA The National 2026" loading="lazy" />
-          <div class="pub-body">
-            <span class="tag" style="margin-bottom: 0.7rem;">Research Poster</span>
-            <h3>Staged Dynamization for Salvage of Recurrent 1st MTPJ Joint Nonunion</h3>
-            <p>Novel technique using K-wires and teriparatide augmentation. Presented at APMA The National 2026.</p>
-            <div class="pub-footer">
-              <span class="tag">APMA The National · 2026</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <div style="margin-top: 2rem; text-align: right;">
-        <a href="pages/research.html" class="btn btn-outline">All Research &amp; Publications →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       WHAT I WRITE ABOUT (Substack Preview)
-  ============================================================ -->
-  <section class="section">
-    <div class="container">
-      <div class="split-2-top">
-
-        <div>
-          <span class="section-tag">Sole Intelligence on Substack</span>
-          <h2>Practical AI for physicians who don't have time for hype</h2>
-          <p style="margin-top: 1rem;">
-            Every piece is written for clinicians in the real world — concise, grounded, and
-            focused on what you can actually use. The goal isn't to work less.
-            It's to work differently.
-          </p>
-          <a href="https://substack.com/@soleintell" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top: 1.5rem;">
-            Subscribe free →
-          </a>
-        </div>
-
-        <div>
-          <div class="topic-item">
-            <div class="topic-num">01</div>
-            <div>
-              <h3>Which AI tools are actually worth it</h3>
-              <p>Cutting through the noise on what belongs in your clinical workflow and what doesn't.</p>
-            </div>
-          </div>
-          <div class="topic-item">
-            <div class="topic-num">02</div>
-            <div>
-              <h3>LLMs in clinical and surgical practice</h3>
-              <p>Practical, day-to-day uses for large language models — documentation, research, decision support.</p>
-            </div>
-          </div>
-          <div class="topic-item">
-            <div class="topic-num">03</div>
-            <div>
-              <h3>AI for biomedical research</h3>
-              <p>How to accelerate literature review, poster prep, and manuscript writing without sacrificing rigor.</p>
-            </div>
-          </div>
-          <div class="topic-item">
-            <div class="topic-num">04</div>
-            <div>
-              <h3>The healthcare AI landscape</h3>
-              <p>Where medicine and technology intersect in podiatry and beyond — and what it means for practice.</p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       ADVOCACY TEASER
-  ============================================================ -->
-  <section class="section section-alt">
-    <div class="container">
-      <span class="section-tag">Advocacy</span>
-
-      <div class="advocacy-intro">
-        <div>
-          <h2>Putting an MHA to work on the Hill</h2>
-          <p style="margin-top: 1rem;">
-            Dr. Sorensen has traveled to Capitol Hill to advocate for podiatric legislation,
-            including Medicare physician fee schedule reform and the Diabetic Shoe Bill. He participated
-            in the swearing-in ceremony of APMA's 100th President and serves on the 2025–26 APMA
-            Emerging Leaders Program cohort.
-          </p>
-          <a href="pages/advocacy.html" class="btn btn-outline" style="margin-top: 1.5rem;">
-            Advocacy &amp; Speaking →
-          </a>
-        </div>
-      </div>
-
-      <div class="advocacy-photos">
-        <div class="photo-frame">
-          <img src="ToddYoung.jpg" alt="Dr. Sorensen meeting with U.S. Senator Todd Young (R-IN) and Dr. Patrick DeHeer, DPM, 100th APMA President, to discuss the Diabetic Shoe Bill" loading="lazy" />
-          <div class="photo-frame-caption">
-            Met with U.S. Senator Todd Young (R-IN) and Dr. Patrick DeHeer, DPM (100th President, American Podiatric Medical Association) to discuss the Diabetic Shoe Bill and its impact on patient access to preventive footwear care · Washington, D.C., November 2025
-          </div>
-        </div>
-        <div class="photo-frame">
-          <img src="Lobbying.jpg" alt="Dr. Sorensen explaining Medicare physician fee schedule effects to congressional staffers alongside APMA 99th President Dr. Brooke Bisbee" loading="lazy" />
-          <div class="photo-frame-caption">
-            Explaining the long-term, compounding effects of recent Medicare physician fee schedule changes to staffers in a congressional office on Capitol Hill, alongside 99th APMA President Dr. Brooke Bisbee, DPM · November 2025
-          </div>
-        </div>
-      </div>
-
-      <p class="photo-credit">Photos: Lisa Helfert Photography · November 2025</p>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       NEWSLETTER CTA BAND
-  ============================================================ -->
-  <section class="cta-band">
-    <div class="container">
-      <div class="cta-band-inner">
-        <div>
-          <h2>Stay sharp. Subscribe to Sole Intelligence.</h2>
-          <p>Practical AI for clinical practice — no fluff, no hype, straight to your inbox.</p>
-        </div>
-        <a href="https://substack.com/@soleintell" target="_blank" rel="noopener" class="btn btn-primary" style="white-space: nowrap;">
-          Subscribe on Substack ↗
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#home" class="brand">
+          <img src="Sole Intelligence Images/logo.jpg" alt="Sole Intelligence logo" class="brand-logo" />
+          <span>Sole Intelligence</span>
         </a>
+
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav id="site-nav" class="site-nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#advocacy">Advocacy</a>
+          <a href="#speaking">Speaking</a>
+          <a href="#support">Support</a>
+          <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
       </div>
-    </div>
-  </section>
+    </header>
 
-  <!-- ============================================================
-       CONTACT FORM
-  ============================================================ -->
-  <section class="section" id="contact">
-    <div class="container">
-      <div class="split-2-top">
+    <main>
+      <section id="home" class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Practical AI for podiatry training</p>
+            <h1>Helping the next generation of podiatrists use AI where it actually matters.</h1>
+            <p class="hero-text">
+              Sole Intelligence equips podiatry students and residents with the AI tools and knowledge to become more effective clinicians,
+              stronger leaders, and the practitioners the profession needs next.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://substack.com/soleintell" target="_blank" rel="noreferrer">Read the Substack</a>
+              <a class="button button-secondary" href="#speaking">Bring Peter to your program</a>
+            </div>
+            <div class="micro-points">
+              <span>Medicine first</span>
+              <span>AI without hype</span>
+                          </div>
+          </div>
 
-        <div>
-          <span class="section-tag">Get in Touch</span>
-          <h2>Speaking inquiries &amp; collaboration</h2>
-          <p style="margin-top: 1rem;">
-            Interested in having Dr. Sorensen speak at your residency program, conference,
-            or institutional event on AI, clinical tools, or healthcare policy? Reach out below.
-          </p>
-          <div style="margin-top: 2rem;">
-            <div class="topic-item" style="border-bottom: none; padding-top: 0;">
-              <div class="topic-num">→</div>
-              <div>
-                <h3 style="font-size: 0.85rem;">Speaking Topics</h3>
-                <p style="font-size: 0.8rem;">AI in clinical practice, LLMs in biomedical research, current healthcare AI landscape</p>
+          <div class="hero-media card">
+            <video class="hero-video" autoplay muted loop playsinline controls poster="Sole Intelligence Images/logo.jpg">
+              <source src="Sole Intelligence Images/logoanimation.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <p class="media-note">Logo animation</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section strip">
+        <div class="container strip-grid">
+          <article class="strip-card">
+            <h2>Lowering the barrier to entry</h2>
+            <p>
+              The goal is not more noise. It is clearer tools, better workflows, and a more realistic path into research,
+              advocacy, leadership, and modern clinical practice.
+            </p>
+          </article>
+          <article class="strip-card">
+            <h2>What this looks like</h2>
+            <p>
+              Day-to-day AI use, research support, better information habits, sharper communication, and more efficient work that protects
+              both quality and bandwidth.
+            </p>
+          </article>
+          <article class="strip-card">
+            <h2>Who it is for</h2>
+            <p>
+              Podiatry students, residents, and training programs that want practical guidance instead of vague futurism.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container section-head">
+          <div>
+            <p class="eyebrow">Latest writing</p>
+            <h2>From the Substack</h2>
+          </div>
+          <a class="text-link" href="https://substack.com/soleintell" target="_blank" rel="noreferrer">Visit Substack</a>
+        </div>
+        <div class="container">
+          <div id="substack-posts" class="post-grid">
+            <article class="post-card skeleton-card">
+              <div class="skeleton skeleton-line wide"></div>
+              <div class="skeleton skeleton-line"></div>
+              <div class="skeleton skeleton-line short"></div>
+            </article>
+            <article class="post-card skeleton-card hide-mobile">
+              <div class="skeleton skeleton-line wide"></div>
+              <div class="skeleton skeleton-line"></div>
+              <div class="skeleton skeleton-line short"></div>
+            </article>
+            <article class="post-card skeleton-card hide-mobile">
+              <div class="skeleton skeleton-line wide"></div>
+              <div class="skeleton skeleton-line"></div>
+              <div class="skeleton skeleton-line short"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container about-grid">
+          <div class="about-image card">
+            <img src="Sole Intelligence Images/headshot.jpg" alt="Headshot of Peter Sorensen, DPM, MHA" />
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow">About</p>
+            <h2>Peter Sorensen, DPM, MHA</h2>
+            <p>
+              Peter Sorensen is a podiatry resident, educator, and builder focused on helping the next generation navigate medicine with more clarity and less friction.
+              He earned his DPM and MHA from Des Moines University after completing a Spanish degree at Southern Utah University, and his path into podiatry began after an ankle injury and surgery of his own.
+            </p>
+            <p>
+              Sole Intelligence grew out of two overlapping interests: practical medical education and the real-world use of AI. Peter has spoken with residency programs about using AI in research and clinical life, serves as Podiatry Residency Research Chief for ASVI,
+              and is a resident member of the American College of Artificial Intelligence and Medicine.
+            </p>
+            <p>
+              His work also extends beyond the clinic. Through advocacy, policy engagement, and APMA leadership spaces, he puts his MHA to work on issues that shape the future of the profession, including Capitol Hill meetings on podiatry legislation and involvement with the APMA Emerging Leaders Program for 2026–2027.
+            </p>
+            <div class="badge-row">
+              <span class="badge">Clinical education</span>
+              <span class="badge">Biomedical research</span>
+              <span class="badge">Health policy</span>
+              <span class="badge">AI literacy</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section alt-section">
+        <div class="container section-head">
+          <div>
+            <p class="eyebrow">Research</p>
+            <h2>Selected publications and presentations</h2>
+          </div>
+        </div>
+        <div class="container cards-grid research-grid">
+          <article class="content-card">
+            <img src="Sole Intelligence Images/Martorell.jpg" alt="Martorell ulcer publication visual" />
+            <div class="content-card-body">
+              <p class="card-kicker">Peer-reviewed publication</p>
+              <h3>Recurrent Martorell ulcer in Wounds</h3>
+              <p>Case report on recurrent Martorell’s ulcer with therapeutic success in a hypertensive patient.</p>
+              <a href="https://www.hmpgloballearningnetwork.com/site/wounds/case-report/recurrent-martorell-ulcer-patient-hypertension-therapeutic-success" target="_blank" rel="noreferrer">Read publication</a>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <img src="Sole Intelligence Images/PCFD.jpg" alt="Podiatry Today cover feature on progressive collapsing flatfoot deformity surgery" />
+            <div class="content-card-body">
+              <p class="card-kicker">Cover feature</p>
+              <h3>Advances in Progressive Collapsing Flatfoot Deformity Surgery</h3>
+              <p>Primary author on the January 2025 Podiatry Today cover feature.</p>
+              <a href="https://www.hmpgloballearningnetwork.com/site/podiatry/advances-progressive-collapsing-flatfoot-deformity-surgery" target="_blank" rel="noreferrer">Read feature</a>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <img src="Sole Intelligence Images/Staged Dynamization.jpg" alt="Poster for staged dynamization nonunion salvage technique" />
+            <div class="content-card-body">
+              <p class="card-kicker">Poster presentation</p>
+              <h3>Staged Dynamization for Salvage of Recurrent 1st MTPJ Joint Nonunion</h3>
+              <p>A novel salvage technique using K-wires and teriparatide augmentation. Presented at APMA The National 2026.</p>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <img src="Sole Intelligence Images/Calc Fx.jpg" alt="Poster for bilateral calcaneal stress fractures case study" />
+            <div class="content-card-body">
+              <p class="card-kicker">Poster presentation</p>
+              <h3>Bilateral Calcaneal Stress Fractures</h3>
+              <p>Case study following shoe gear transition. Presented at APMA The National 2025.</p>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <img src="Sole Intelligence Images/Fish Skin.jpg" alt="Poster for fish skin grafting in necrotizing fasciitis" />
+            <div class="content-card-body">
+              <p class="card-kicker">Poster presentation</p>
+              <h3>Use of Fish Skin Grafting in Necrotizing Fasciitis</h3>
+              <p>Presented at the ASVI Research Symposium 2025.</p>
+            </div>
+          </article>
+
+          <article class="content-card">
+            <img src="Sole Intelligence Images/miles.jpg" alt="Peter presenting a limb salvage case study at the 2025 MILES conference" />
+            <div class="content-card-body">
+              <p class="card-kicker">Conference presentation</p>
+              <h3>MILES Conference 2025</h3>
+              <p>Limb salvage case presentation in San Antonio.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="advocacy" class="section">
+        <div class="container section-head">
+          <div>
+            <p class="eyebrow">Advocacy</p>
+            <h2>Policy, leadership, and showing up where decisions get made</h2>
+          </div>
+        </div>
+        <div class="container advocacy-layout">
+          <div class="advocacy-copy">
+            <p>
+              Peter’s advocacy work sits at the intersection of podiatric medicine, health policy, and practical leadership. That includes meetings on Capitol Hill,
+              engagement with APMA House of Delegates discussions, and a clear interest in helping residents and students feel less shut out from the rooms where professional decisions happen.
+            </p>
+            <p>
+              This is part of the same mission behind Sole Intelligence: lowering barriers, clarifying what matters, and helping more people participate with confidence.
+            </p>
+            <div class="feature-list">
+              <div class="feature-item">
+                <h3>MHA in action</h3>
+                <p>Using management and policy training in service of the profession.</p>
+              </div>
+              <div class="feature-item">
+                <h3>Hill advocacy</h3>
+                <p>Including diabetic shoe bill legislation and conversations around Medicare fee schedule impacts.</p>
+              </div>
+              <div class="feature-item">
+                <h3>Leadership development</h3>
+                <p>APMA engagement, HOD participation, and Emerging Leaders Program involvement.</p>
               </div>
             </div>
+            <a class="button button-secondary" href="https://www.instagram.com/reel/DRdH66zDjT1/" target="_blank" rel="noreferrer">Watch APMA Capitol video</a>
           </div>
 
-          <div style="margin-top: 2rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
-            <a href="https://www.linkedin.com/in/peter-sorensen-6b8b1a13b" target="_blank" rel="noopener" class="social-icon" title="LinkedIn">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            </a>
-            <a href="https://www.instagram.com/dr.peter.sorensen" target="_blank" rel="noopener" class="social-icon" title="Instagram">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
-            </a>
-            <a href="https://www.threads.com/@petabr3add" target="_blank" rel="noopener" class="social-icon" title="Threads">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
-            </a>
-            <a href="https://substack.com/@soleintell" target="_blank" rel="noopener" class="social-icon" title="Substack">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5h18M3 9.5h18M3 14l9 5 9-5V9.5H3V14z"/></svg>
-            </a>
+          <div class="gallery-stack">
+            <figure class="gallery-card">
+              <img src="Sole Intelligence Images/ToddYoung.jpg" alt="Peter Sorensen meeting with Senator Todd Young and Dr. Patrick DeHeer" />
+              <figcaption>
+                Meeting with Senator Todd Young of Indiana and Dr. Patrick DeHeer, DPM, 100th APMA President. <span>Photo credit: Lisa Helfert Photography.</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery-card">
+              <img src="Sole Intelligence Images/Lobbying.jpg" alt="Peter Sorensen lobbying on Capitol Hill about Medicare physician fee schedule changes" />
+              <figcaption>
+                Advocating on Capitol Hill in November 2025 regarding the long-term effects of recent Medicare physician fee schedule updates, alongside APMA’s 99th President, Dr. Brooke Bisbee. <span>Photo credit: Lisa Helfert Photography.</span>
+              </figcaption>
+            </figure>
+            <figure class="gallery-card">
+              <img src="Sole Intelligence Images/speaking.jpg" alt="Peter Sorensen speaking at the 2026 APMA House of Delegates" />
+              <figcaption>
+                Speaking in favor of the resident and fellow delegation proposition as an HOD observer during the 2026 APMA House of Delegates.
+              </figcaption>
+            </figure>
+            <figure class="gallery-card">
+              <img src="Sole Intelligence Images/apma.jpg" alt="Peter Sorensen at the APMA podium with Dr. Savannah Santiago" />
+              <figcaption>
+                At the APMA podium with Dr. Savannah Santiago.
+              </figcaption>
+            </figure>
+            <figure class="gallery-card">
+              <img src="Sole Intelligence Images/elp.jpg" alt="APMA News quote from Peter Sorensen in the January February 2026 edition" />
+              <figcaption>
+                Featured in APMA News, January/February 2026 edition.
+                <a href="http://nxtbook.com/nxtbooks/apma/news_20260102/index.php#/p/12" target="_blank" rel="noreferrer">View issue excerpt</a>
+              </figcaption>
+            </figure>
           </div>
         </div>
+      </section>
 
-        <!-- Contact Form -->
-        <div>
-          <!-- Replace with your Formspree endpoint -->
-          <form id="contactForm" action="https://formspree.io/f/xykbwjvn" method="POST">
-            <div class="form-group">
-              <label class="form-label" for="name">Name</label>
-              <input class="form-input" type="text" id="name" name="name" placeholder="Your name" required />
+      <section id="speaking" class="section alt-section">
+        <div class="container section-head">
+          <div>
+            <p class="eyebrow">Speaking</p>
+            <h2>Available for residency programs and podiatry schools</h2>
+          </div>
+        </div>
+        <div class="container speaking-grid">
+          <div class="topic-panel card">
+            <h3>Topics Peter can cover</h3>
+            <ul>
+              <li>Current AI tools worth paying attention to</li>
+              <li>The current AI, healthcare, and podiatry landscape</li>
+              <li>How to use LLMs in clinic, surgery, and daily workflow</li>
+              <li>Using AI for biomedical research</li>
+              <li>Using AI for board studying and learning efficiently</li>
+              <li>How to sort signal from noise and focus on what matters</li>
+            </ul>
+            <a class="button button-primary" href="#contact">Request a talk</a>
+          </div>
+          <div class="topic-gallery">
+            <figure class="gallery-card">
+              <img src="Sole Intelligence Images/IPMA.jpg" alt="Peter Sorensen speaking at the Indiana Podiatric Medical Association meeting" />
+              <figcaption>
+                Speaking at the 2025 Indiana Podiatric Medical Association meeting on using AI in biomedical research.
+              </figcaption>
+            </figure>
+            <figure class="gallery-card">
+              <img src="Sole Intelligence Images/award.jpg" alt="Resident faculty award at the 2025 MILES conference" />
+              <figcaption>
+                Recognized as resident faculty at the 2025 MILES conference.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="support" class="section">
+        <div class="container support-grid">
+          <div>
+            <p class="eyebrow">Support</p>
+            <h2>Interested in helping Sole Intelligence grow?</h2>
+            <p>
+              Sole Intelligence is an early-stage educational platform with a simple aim: make useful AI knowledge more accessible to podiatry students,
+              residents, and training programs. If you believe in that mission and want to help support responsible growth, collaboration, or sponsorship,
+              I’d love to hear from you.
+            </p>
+            <p>
+              Support can look like funding, strategic partnership, speaking opportunities, or simply helping expand the reach of the work.
+            </p>
+          </div>
+          <div class="support-card card">
+            <h3>Ways to help</h3>
+            <ul>
+              <li>Sponsor educational content or speaking</li>
+              <li>Back early platform and startup costs</li>
+              <li>Connect Sole Intelligence with programs or organizations</li>
+              <li>Share the Substack with students and residents</li>
+            </ul>
+            <a class="button button-primary" href="#contact">Start a conversation</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt-section">
+        <div class="container contact-grid">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Reach out</h2>
+            <p>
+              For speaking, sponsorship, collaboration, or general questions, use the form or connect on social.
+            </p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/peter-sorensen-6b8b1a13b?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="https://www.instagram.com/dr.peter.sorensen?igsh=MTZvbG00ZTBsaXZwOQ%3D%3D&utm_source=qr" target="_blank" rel="noreferrer">Instagram</a>
+              <a href="https://www.threads.com/@petabr3add" target="_blank" rel="noreferrer">Threads</a>
+              <a href="https://substack.com/soleintell" target="_blank" rel="noreferrer">Substack</a>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="email">Email</label>
-              <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com" required />
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="subject">Subject</label>
-              <input class="form-input" type="text" id="subject" name="subject" placeholder="Speaking inquiry, collaboration, etc." />
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="message">Message</label>
-              <textarea class="form-textarea" id="message" name="message" placeholder="Tell me a bit about your event or question..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
-              Send Message
-            </button>
+
+          </div>
+
+          <form class="contact-form card" action="https://formspree.io/f/xykbwjvn" method="POST">
+            <label>
+              Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              Organization
+              <input type="text" name="organization" />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="6" required placeholder="Tell me what you’re working on or how I can help."></textarea>
+            </label>
+            <button class="button button-primary" type="submit">Send message</button>
           </form>
-          <div id="formSuccess" class="form-success">
-            <p>✓ Message received — I'll be in touch soon.</p>
+        </div>
+      </section>
+      <section class="page-signoff">
+        <div class="container">
+          <div class="playful-video-wrap card">
+            <video class="playful-logo-video" autoplay muted loop playsinline controls poster="Sole Intelligence Images/logo.jpg">
+              <source src="Sole Intelligence Images/logoanimationplayful.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
           </div>
         </div>
+      </section>
+    </main>
 
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       FOOTER
-  ============================================================ -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-inner">
-
-        <!-- Brand -->
-        <div class="footer-brand">
-          <a href="index.html" class="nav-logo" style="font-size: 0.9rem;">
-            <div class="nav-logo-mark">
-              <svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M7 1L13 7L7 13L1 7L7 1Z" stroke="#3A9EA5" stroke-width="1.2" fill="none"/></svg>
-            </div>
-            Sole<span>Intelligence</span>
-          </a>
-          <p style="margin-top: 0.75rem;">
-            Practical AI for clinical medicine.<br>
-            Written by a podiatric physician who uses these tools every day.
-          </p>
-          <p style="margin-top: 0.5rem; font-size: 0.78rem;">soleintell.com</p>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand footer-brand">
+            <img src="Sole Intelligence Images/logo.jpg" alt="Sole Intelligence logo" class="brand-logo" />
+            <span>Sole Intelligence</span>
+          </div>
+          <p class="footer-copy">Practical AI for podiatry students and residents.</p>
         </div>
-
-        <!-- Nav links -->
         <div class="footer-links">
-          <h5>Navigate</h5>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="pages/about.html">About</a></li>
-            <li><a href="pages/research.html">Research</a></li>
-            <li><a href="pages/advocacy.html">Advocacy &amp; Speaking</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
-          </ul>
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#advocacy">Advocacy</a>
+          <a href="#contact">Contact</a>
         </div>
-
-        <!-- Social -->
-        <div class="footer-social">
-          <h5>Connect</h5>
-          <div class="social-icons" style="flex-direction: column; gap: 0.6rem;">
-            <a href="https://substack.com/@soleintell" target="_blank" rel="noopener" class="footer-links" style="font-size: 0.85rem; color: var(--accent); text-decoration: none;">Substack ↗</a>
-            <a href="https://www.linkedin.com/in/peter-sorensen-6b8b1a13b" target="_blank" rel="noopener" style="font-size: 0.85rem; color: var(--text-muted); text-decoration: none;">LinkedIn ↗</a>
-            <a href="https://www.instagram.com/dr.peter.sorensen" target="_blank" rel="noopener" style="font-size: 0.85rem; color: var(--text-muted); text-decoration: none;">Instagram ↗</a>
-            <a href="https://www.threads.com/@petabr3add" target="_blank" rel="noopener" style="font-size: 0.85rem; color: var(--text-muted); text-decoration: none;">Threads ↗</a>
-          </div>
-        </div>
-
       </div>
-
-      <div class="footer-bottom">
-        <p>© 2025 Sole Intelligence, LLC · soleintell.com</p>
-        <p>Peter Sorensen, DPM, MHA · Indianapolis, IN</p>
+      <div class="container legal">
+        <p>
+          Disclaimer: All views, opinions, and commentary on this website are Peter Sorensen’s own and are provided for educational and informational purposes only.
+        </p>
       </div>
-    </div>
-  </footer>
+    </footer>
+  </div>
 
-  <script src="scripts/main.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
